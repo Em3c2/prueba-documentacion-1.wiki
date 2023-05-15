@@ -1,0 +1,1 @@
+Estos son los footers dde mi wiki
